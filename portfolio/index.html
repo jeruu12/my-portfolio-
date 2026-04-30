@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <title>CHERUIYOT EMMANUEL · 4+ Years · Chroma Forge Portfolio</title>
+  <!-- Google Fonts + Font Awesome -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,300;14..32,400;14..32,600;14..32,700;14..32,800;14..32,900&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+  <style>
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Inter', sans-serif;
+      background-image: url('https://images.pexels.com/photos/196644/pexels-photo-196644.jpeg?auto=compress&cs=tinysrgb&w=1600');
+      background-size: cover;
+      background-attachment: fixed;
+      background-position: center 20%;
+      background-repeat: no-repeat;
+      position: relative;
+      color: #f0f3f8;
+      scroll-behavior: smooth;
+    }
+
+    body::before {
+      content: "";
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: rgba(15, 20, 35, 0.55);
+      backdrop-filter: brightness(1.02) blur(2px);
+      z-index: -1;
+    }
+
+    .bg-glow {
+      position: fixed;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 100%;
+      background: radial-gradient(ellipse at 70% 30%, rgba(255, 200, 150, 0.08), transparent 70%);
+      pointer-events: none;
+      z-index: -1;
+    }
+
+    .container {
+      max-width: 1300px;
+      margin: 0 auto;
+      padding: 0 36px;
+    }
+
+    header {
+      background: rgba(18, 22, 40, 0.55);
+      backdrop-filter: blur(12px);
+      border-bottom: 1px solid rgba(255, 220, 160, 0.4);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1rem 0;
+      flex-wrap: wrap;
+    }
+
+    .logo {
+      font-size: 2rem;
+      font-weight: 900;
+      background: linear-gradient(135deg, #FFD966, #FF6B6B, #6C63FF, #FF9F1C, #C77DFF);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      animation: softPulse 2s infinite alternate;
+    }
+
+    @keyframes softPulse {
+      0% { filter: drop-shadow(0 0 2px #ffb347);}
+      100% { filter: drop-shadow(0 0 8px #ff6b6b);}
+    }
+
+    .nav-links {
+      display: flex;
+      gap: 2rem;
+      list-style: none;
+    }
+
+    .nav-links a {
+      text-decoration: none;
+      font-weight: 700;
+      color: #FFF6E5;
+      transition: 0.25s;
+      font-size: 1rem;
+      letter-spacing: -0.2px;
+    }
+
+    .nav-links a:hover {
+      color: #FFD966;
+      text-shadow: 0 0 6px #ffb86b;
+    }
+
+    .btn {
+      display: inline-block;
+      background: linear-gradient(115deg, #FF512F, #F09819, #FF6A88, #F9D423);
+      background-size: 200% auto;
+      color: white;
+      padding: 0.8rem 2rem;
+      border-radius: 60px;
+      font-weight: 800;
+      text-decoration: none;
+      transition: 0.3s;
+      border: none;
+      cursor: pointer;
+      box-shadow: 0 8px 18px rgba(0,0,0,0.2);
+      animation: gradientShift 3s ease infinite;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .btn-outline {
+      background: transparent;
+      border: 2px solid #FF9F4A;
+      color: #FFE3B0;
+      box-shadow: none;
+      backdrop-filter: blur(5px);
+    }
+
+    .btn-outline:hover {
+      background: linear-gradient(95deg, #ff8c42, #ff5e7c);
+      color: white;
+      transform: scale(1.02);
+    }
+
+    .btn:hover {
+      transform: translateY(-4px) scale(1.02);
+      box-shadow: 0 18px 28px rgba(255, 81, 47, 0.4);
+    }
+
+    .hero {
+      padding: 5rem 0 5rem;
+    }
+
+    .hero-grid {
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-wrap: wrap;
+      gap: 2rem;
+    }
+
+    .hero-content {
+      flex: 1;
+      max-width: 800px;
+      background: rgba(25, 30, 45, 0.5);
+      backdrop-filter: blur(8px);
+      border-radius: 48px;
+      padding: 2rem 2rem;
+      border: 1px solid rgba(255, 215, 150, 0.5);
+      text-align: center;
+    }
+
+    .hero-badge {
+      background: linear-gradient(145deg, #fee140, #fa709a);
+      color: #1f1a2e;
+      padding: 0.4rem 1.2rem;
+      border-radius: 60px;
+      font-weight: 800;
+      display: inline-block;
+      margin-bottom: 1.2rem;
+    }
+
+    .hero-content h1 {
+      font-size: 3.5rem;
+      line-height: 1.2;
+      font-weight: 900;
+      background: linear-gradient(135deg, #FFF5C2, #FFB347, #FF6F91, #6C5CE7);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-highlight {
+      background: linear-gradient(125deg, #FFD700, #FF1493, #00E5FF);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+
+    .hero-content p {
+      font-size: 1.1rem;
+      margin: 1.5rem 0 2rem;
+      font-weight: 500;
+      color: #fef0db;
+    }
+
+    .hero-stats {
+      display: flex;
+      gap: 1.5rem;
+      flex-wrap: wrap;
+      margin-top: 2rem;
+      justify-content: center;
+    }
+
+    .stat-item {
+      background: rgba(0, 0, 0, 0.4);
+      backdrop-filter: blur(6px);
+      padding: 0.6rem 1.2rem;
+      border-radius: 60px;
+      border-left: 3px solid #ffb347;
+    }
+    .stat-number {
+      font-size: 2rem;
+      font-weight: 900;
+      background: linear-gradient(145deg, #ffe259, #ffa751);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .stat-label {
+      color: #ffefcf;
+      font-weight: 600;
+    }
+
+    section {
+      padding: 5rem 0;
+    }
+
+    h2 {
+      font-size: 2.6rem;
+      background: linear-gradient(145deg, #FFD6A5, #FFB347, #F28482);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+      display: inline-block;
+      margin-bottom: 0.8rem;
+    }
+
+    .section-subhead {
+      font-size: 1.1rem;
+      background: rgba(20, 25, 45, 0.5);
+      backdrop-filter: blur(6px);
+      display: inline-block;
+      padding: 0.3rem 1.2rem;
+      border-radius: 40px;
+      color: #ffefcf;
+      font-weight: 500;
+    }
+
+    .skills-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .skill-card {
+      background: rgba(30, 35, 55, 0.55);
+      backdrop-filter: blur(10px);
+      border-radius: 32px;
+      padding: 2rem 1.5rem;
+      transition: 0.3s;
+      border: 1px solid rgba(255, 190, 100, 0.5);
+    }
+    .skill-card:hover {
+      transform: translateY(-8px);
+      background: rgba(45, 50, 75, 0.7);
+      border-color: #ffb86c;
+    }
+    .skill-icon {
+      font-size: 2.8rem;
+      background: linear-gradient(145deg, #f9d976, #f39f86);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .skill-card h3 {
+      color: #fff2df;
+    }
+
+    .timeline-item {
+      background: rgba(20, 25, 45, 0.55);
+      backdrop-filter: blur(8px);
+      border-radius: 36px;
+      padding: 1.5rem 2rem;
+      margin-bottom: 1.5rem;
+      border-left: 6px solid #ffb347;
+      transition: 0.25s;
+    }
+    .timeline-item:hover {
+      transform: translateX(10px);
+      background: rgba(30, 35, 60, 0.7);
+    }
+    .timeline-year {
+      font-weight: 800;
+      color: #ffbc6e;
+    }
+    .timeline-title {
+      font-size: 1.5rem;
+      font-weight: 800;
+      background: linear-gradient(120deg, #FFE0B5, #FFA07A);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .timeline-company, .timeline-desc {
+      color: #f5e6d3;
+    }
+
+    .projects-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+      gap: 2rem;
+      margin-top: 2rem;
+    }
+    .project-card {
+      background: rgba(20, 22, 40, 0.6);
+      backdrop-filter: blur(10px);
+      border-radius: 32px;
+      overflow: hidden;
+      transition: 0.3s;
+      border: 1px solid rgba(255, 180, 100, 0.6);
+      opacity: 0;
+      transform: translateY(25px);
+      animation: cardReveal 0.6s forwards;
+      animation-delay: calc(0.08s * var(--i, 1));
+    }
+    @keyframes cardReveal {
+      to { opacity: 1; transform: translateY(0); }
+    }
+    .project-card:hover {
+      transform: scale(1.02) translateY(-8px);
+      border-color: #ff9f4a;
+      box-shadow: 0 25px 35px -8px rgba(0,0,0,0.3);
+    }
+    .project-img {
+      background: linear-gradient(135deg, #ffb88c, #ff6e7f, #f9d976);
+      height: 160px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 3rem;
+      color: #2c1a2b;
+    }
+    .project-info p {
+      color: #f0e2ce;
+    }
+    .tag {
+      background: rgba(255, 220, 150, 0.9);
+      color: #521c2c;
+      font-weight: 700;
+      display: inline-block;
+      padding: 0.2rem 0.8rem;
+      border-radius: 40px;
+      margin-right: 0.5rem;
+      font-size: 0.75rem;
+    }
+    .project-tags {
+      margin-top: 0.8rem;
+    }
+
+    .contact-flex {
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 2rem;
+      background: rgba(15, 20, 35, 0.65);
+      backdrop-filter: blur(12px);
+      border-radius: 56px;
+      padding: 2.5rem;
+      border: 1px solid rgba(255, 200, 100, 0.5);
+    }
+    .contact-left h3 {
+      font-size: 1.8rem;
+      background: linear-gradient(125deg, #ffe6b0, #ffae7a);
+      -webkit-background-clip: text;
+      background-clip: text;
+      color: transparent;
+    }
+    .contact-details {
+      color: #ffefcf;
+      margin: 1rem 0;
+    }
+    .contact-details div {
+      margin: 0.5rem 0;
+    }
+    .social-links a {
+      background: rgba(255,200,120,0.2);
+      display: inline-flex;
+      width: 44px;
+      height: 44px;
+      align-items: center;
+      justify-content: center;
+      border-radius: 60px;
+      margin-right: 12px;
+      transition: 0.2s;
+      color: #ffddb0;
+      text-decoration: none;
+    }
+    .social-links a:hover {
+      background: #ff9f4a;
+      color: #1c142b;
+      transform: scale(1.1);
+    }
+    .contact-right input, .contact-right textarea {
+      width: 100%;
+      background: #fffef5;
+      border-radius: 60px;
+      padding: 0.9rem 1.2rem;
+      font-weight: 500;
+      border: none;
+      margin-bottom: 1rem;
+      font-family: inherit;
+    }
+    .contact-right textarea {
+      border-radius: 32px;
+      resize: vertical;
+    }
+    footer {
+      text-align: center;
+      padding: 2rem;
+      background: rgba(0, 0, 0, 0.45);
+      backdrop-filter: blur(6px);
+      color: #ffefcf;
+    }
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.8s ease, transform 0.8s ease;
+    }
+    .fade-up.visible {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 780px) {
+      .hero-content h1 { font-size: 2.2rem; }
+      .navbar { flex-direction: column; gap: 0.8rem; }
+      .container { padding: 0 20px; }
+    }
+  </style>
+</head>
+<body>
+<div class="bg-glow"></div>
+
+<header>
+  <div class="container">
+    <div class="navbar">
+      <div class="logo">✨ CHERUIYOT EMMANUEL ✦</div>
+      <ul class="nav-links">
+        <li><a href="#home"><i class="fas fa-code-branch"></i> Home</a></li>
+        <li><a href="#expertise"><i class="fas fa-cogs"></i> Expertise</a></li>
+        <li><a href="#work"><i class="fas fa-timeline"></i> Journey</a></li>
+        <li><a href="#projects"><i class="fas fa-cubes"></i> Projects</a></li>
+        <li><a href="#contact"><i class="fas fa-paper-plane"></i> Connect</a></li>
+      </ul>
+    </div>
+  </div>
+</header>
+
+<main>
+  <!-- Hero Section -->
+  <section id="home" class="hero">
+    <div class="container hero-grid">
+      <div class="hero-content">
+        <span class="hero-badge"><i class="fas fa-gem"></i> 4+ years · Visionary Architect</span>
+        <h1>Crafting <span class="hero-highlight">digital universes</span> <br>with 4+ years of fire</h1>
+        <p><i class="fas fa-meteor"></i> Blending code, color & creativity — I turn complex ideas into breathtaking web experiences used by millions.</p>
+        <div>
+          <a href="#contact" class="btn"><i class="fas fa-feather"></i> Ignite project</a>
+          <a href="#projects" class="btn btn-outline" style="margin-left: 1rem;"><i class="fas fa-sparkles"></i> Explore work</a>
+        </div>
+        <div class="hero-stats">
+          <div class="stat-item"><span class="stat-number">30+</span><br><span class="stat-label">Shipped products</span></div>
+          <div class="stat-item"><span class="stat-number">12</span><br><span class="stat-label">Global clients</span></div>
+          <div class="stat-item"><span class="stat-number">4+</span><br><span class="stat-label">Years of impact</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expertise Section -->
+  <section id="expertise">
+    <div class="container">
+      <h2>⚡ Chromatic expertise</h2>
+      <div class="section-subhead">4+ years of full-stack brilliance + creative soul</div>
+      <div class="skills-grid">
+        <div class="skill-card"><div class="skill-icon"><i class="fab fa-react"></i></div><h3>Frontend Alchemy</h3><p>React, Vue, Next, TypeScript — interactive, accessible & blazing fast.</p></div>
+        <div class="skill-card"><div class="skill-icon"><i class="fas fa-cloud-arrow-up"></i></div><h3>Backend Sorcery</h3><p>Node.js, Python, Go, GraphQL, serverless & cloud-native architecture.</p></div>
+        <div class="skill-card"><div class="skill-icon"><i class="fas fa-mobile-screen"></i></div><h3>Cross‑platform magic</h3><p>React Native, Flutter — one codebase, flawless experience.</p></div>
+        <div class="skill-card"><div class="skill-icon"><i class="fas fa-rainbow"></i></div><h3>DevOps & scaling</h3><p>K8s, Docker, CI/CD, performance tuning & colorful monitoring.</p></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Experience Timeline -->
+  <section id="work">
+    <div class="container">
+      <h2>🌟 Radiant journey</h2>
+      <div class="section-subhead">Proven evolution across continents & industries</div>
+      <div class="timeline">
+        <div class="timeline-item fade-up"><div class="timeline-year">2022 — present</div><div class="timeline-title">Lead Creative Engineer</div><div class="timeline-company">Nexify · Global remote</div><div class="timeline-desc">Leading 6 engineers, architecting microfrontend platform for 2M+ users, improved performance by 45% & design systems with soul.</div></div>
+        <div class="timeline-item fade-up"><div class="timeline-year">2021 — 2022</div><div class="timeline-title">Senior Full Stack Artist</div><div class="timeline-company">VectraLabs · Berlin</div><div class="timeline-desc">Scalable IoT dashboards, real-time data, 3x scalability boost, and interactive data visualizations.</div></div>
+        <div class="timeline-item fade-up"><div class="timeline-year">2020 — 2021</div><div class="timeline-title">Full Stack Engineer</div><div class="timeline-company">CreativeBuro · Remote</div><div class="timeline-desc">Delivered 25+ high-end client projects, built reusable component libraries & e‑commerce platforms.</div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Showcase -->
+  <section id="projects">
+    <div class="container">
+      <h2>✨ Dazzling creations</h2>
+      <div class="section-subhead">Real impact, vibrant interfaces, stellar results</div>
+      <div class="projects-grid">
+        <div class="project-card" style="--i:1;"><div class="project-img"><i class="fas fa-chart-line fa-3x"></i></div><div class="project-info"><h3>FinFlow Aurora</h3><p>Real-time financial dashboard used by 200+ firms. Live analytics & AI predictions.</p><div class="project-tags"><span class="tag">React</span><span class="tag">D3</span><span class="tag">Node</span></div></div></div>
+        <div class="project-card" style="--i:2;"><div class="project-img"><i class="fas fa-store fa-3x"></i></div><div class="project-info"><h3>MarketHub Cosmos</h3><p>Headless commerce platform with AI recs, 50k concurrent users during flash sales.</p><div class="project-tags"><span class="tag">Next.js</span><span class="tag">Strapi</span><span class="tag">Redis</span></div></div></div>
+        <div class="project-card" style="--i:3;"><div class="project-img"><i class="fas fa-heartbeat fa-3x"></i></div><div class="project-info"><h3>MediTrack Prism</h3><p>Healthcare compliance tool, audit logs & secure role management for 600+ clinics.</p><div class="project-tags"><span class="tag">Vue</span><span class="tag">Django</span><span class="tag">PostgreSQL</span></div></div></div>
+        <div class="project-card" style="--i:4;"><div class="project-img"><i class="fas fa-vr-cardboard fa-3x"></i></div><div class="project-info"><h3>AR Canvas Studio</h3><p>Web-based AR configurator for furniture brands, realtime 3D rendering on mobile.</p><div class="project-tags"><span class="tag">Three.js</span><span class="tag">WebGL</span><span class="tag">React</span></div></div></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section id="contact">
+    <div class="container">
+      <div class="contact-flex">
+        <div class="contact-left">
+          <h3>Let's co-create <br>something legendary 🚀</h3>
+          <p style="margin-top: 0.8rem;">Freelance, full-time, or creative collab — 4+ years of expertise distilled into your next big thing.</p>
+          <div class="contact-details">
+            <div><i class="fas fa-envelope"></i> emmanuel.cheruiyot@chromacore.dev</div>
+            <div><i class="fas fa-phone-alt"></i> +254 (700) 123·SPARK</div>
+            <div><i class="fas fa-map-pin"></i> Global / Nairobi remote studio</div>
+          </div>
+          <div class="social-links">
+            <a href="#"><i class="fab fa-github"></i></a>
+            <a href="#"><i class="fab fa-linkedin-in"></i></a>
+            <a href="#"><i class="fab fa-twitter"></i></a>
+            <a href="#"><i class="fab fa-dribbble"></i></a>
+          </div>
+        </div>
+        <div class="contact-right">
+          <form action="#" method="post">
+            <input type="text" placeholder="Your name ✨" required>
+            <input type="email" placeholder="Email address" required>
+            <textarea rows="3" placeholder="Tell me about your vision..."></textarea>
+            <button type="submit" class="btn" style="width:100%; background: linear-gradient(115deg,#FF6A88,#F9D423);">Send rainbow message <i class="fas fa-paper-plane"></i></button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="container">
+    <p>© 2026 Cheruiyot Emmanuel — 4+ years of high‑chroma engineering. Powered by <i class="fas fa-heart" style="color:#ffb56b;"></i> & immersive code.</p>
+  </div>
+</footer>
+
+<script>
+  // Smooth scroll for navigation
+  document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+    anchor.addEventListener('click', function(e) {
+      const href = this.getAttribute('href');
+      if (href === "#" || href === "") return;
+      const target = document.querySelector(href);
+      if (target) {
+        e.preventDefault();
+        target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      }
+    });
+  });
+
+  // Intersection Observer for fade-up animations
+  const fadeElements = document.querySelectorAll('.fade-up');
+  const observer = new IntersectionObserver((entries) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        observer.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.2 });
+  fadeElements.forEach(el => observer.observe(el));
+
+  // Dynamic scroll glow effect
+  window.addEventListener('scroll', () => {
+    const scrollY = window.scrollY;
+    const glow = document.querySelector('.bg-glow');
+    if(glow) {
+      let intensity = Math.min(0.18, scrollY / 2000);
+      glow.style.background = `radial-gradient(ellipse at 70% 20%, rgba(255, 170, 120, ${intensity}), transparent 70%)`;
+    }
+  });
+</script>
+</body>
+</html>
